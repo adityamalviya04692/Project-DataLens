@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import ProfileReplay from './components/ProfileReplay';
 import { getDb, loadBytes } from './lib/duckdb';
 import { strongestContinuousPair } from './lib/charts';
 import { profileTable } from './lib/profile';
@@ -159,6 +160,7 @@ export default function App() {
               Instant profiling, a data quality score, plain-English insights, a dozen auto-generated charts, a SQL
               console and one-click cleaning, powered by DuckDB running inside your browser.
             </p>
+            <ProfileReplay />
           </section>
           <section className="upload-card" aria-label="Upload a dataset">
             <Dropzone onFile={onFile} onSample={onSample} busy={phase.kind === 'loading'} />
