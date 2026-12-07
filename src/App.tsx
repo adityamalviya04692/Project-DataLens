@@ -43,10 +43,10 @@ const SAMPLE_FILE = 'orders.csv';
 function BrandLogo({ size = 28 }: { size?: number }) {
   return (
     <svg className="brand-logo" viewBox="0 0 32 32" width={size} height={size} aria-hidden="true">
-      <rect x="1" y="1" width="30" height="30" fill="#6c35f4" stroke="#000" strokeWidth="2" />
-      <circle cx="14" cy="14" r="6.25" fill="none" stroke="#fff" strokeWidth="2.5" />
-      <path d="m18.5 18.5 7 7" fill="none" stroke="#fff" strokeWidth="2.5" strokeLinecap="square" />
-      <path d="M11.5 14h5M14 11.5v5" stroke="#efe904" strokeWidth="1.5" />
+      <rect x="1" y="1" width="30" height="30" fill="#efe904" stroke="#000" strokeWidth="2" />
+      <circle cx="14" cy="14" r="6.25" fill="none" stroke="#000" strokeWidth="2.5" />
+      <path d="m18.5 18.5 7 7" fill="none" stroke="#000" strokeWidth="2.5" strokeLinecap="square" />
+      <path d="M11.5 14h5M14 11.5v5" stroke="#000" strokeWidth="1.5" />
     </svg>
   );
 }
